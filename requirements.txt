@@ -1,0 +1,5 @@
+streamlit
+numpy
+h5py
+pandas
+altair
